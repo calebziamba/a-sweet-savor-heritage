@@ -40,6 +40,6 @@ defaults:
     values:
       layout: "note"
   - scope:
-      path: "assets/img"
+      path: "assets"
     values:
       image: true
